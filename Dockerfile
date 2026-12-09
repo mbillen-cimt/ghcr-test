@@ -1,4 +1,4 @@
-FROM tomcat:11.0-jdk17-temurin@sha256:48e9d017ae0b3d2b0e54833547fb12e8a5c5e5fe3d2dd200fa9614c3281c774e
+FROM tomcat:11.0-jdk17-temurin@sha256:93e5ed98ba6c99dd6ee8fe3c9d50a25814f7651bb50b470174175d6c7278271a
 
 LABEL org.opencontainers.image.source=https://github.com/mbillen-cimt/ghcr-test
 
